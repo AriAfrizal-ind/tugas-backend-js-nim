@@ -1,0 +1,16 @@
+# Ignore folder node_modules
+node_modules/
+
+# Ignore file package-lock.json (optional)
+package-lock.json
+
+# Ignore environment variables
+.env
+
+# Ignore file log
+*.log
+
+# Ignore file temporary
+*.tmp
+.DS_Store
+Thumbs.db
